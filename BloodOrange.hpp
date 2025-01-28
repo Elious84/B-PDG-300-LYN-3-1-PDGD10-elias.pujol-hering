@@ -7,8 +7,6 @@
 
 #ifndef BloodOrange_HPP_
 #define BloodOrange_HPP_
-
-#include "ACitrus.hpp"
 #include "Orange.hpp"
 
 class BloodOrange : public Orange {

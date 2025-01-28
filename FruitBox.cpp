@@ -57,11 +57,14 @@ IFruit *FruitBox::popFruit()
 }
 
 std::ostream &operator<<(std::ostream &os, const FruitBox &fruit)
-{
+{   os << "[";
     for (int i = 0; i < fruit._fruit.size(); i++) {
         os << "[name: \"" << fruit._fruit[i]->getName()
            << "\", vitamins: " << fruit._fruit[i]->getVitamins()
            << ", peeled: " << (fruit._fruit[i]->isPeeled() ? "true" : "false") << "]";
+        if (i != fruit._fruit.size() - 1)
+            os << ", ";
     }
+    os << "]";
     return os;
 }

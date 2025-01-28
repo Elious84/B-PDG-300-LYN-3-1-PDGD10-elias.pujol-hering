@@ -23,21 +23,22 @@ void FruitUtils::sort(FruitBox &unsorted, FruitBox &lemon, FruitBox &citrus,
     FruitBox &berry)
 {
     IFruit *temp;
+    int size = unsorted._fruit.size();
     int i = 0;
-    while (i < unsorted._fruit.size()) {
+    while (i < size) {
         temp = *unsorted._fruit.begin();
         if (dynamic_cast<Lemon*>(temp)) {
             lemon._fruit.push_back(temp);
-            unsorted._fruit.erase(unsorted._fruit.begin());
+            unsorted.popFruit();
         } else if (dynamic_cast<ACitrus*>(temp)) {
             citrus._fruit.push_back(temp);
-            unsorted._fruit.erase(unsorted._fruit.begin());
+            unsorted.popFruit();
         } else if  (dynamic_cast<ABerry*>(temp)) {
             berry._fruit.push_back(temp);
-            unsorted._fruit.erase(unsorted._fruit.begin());
+            unsorted.popFruit();
         } else {
             unsorted._fruit.push_back(temp);
-            unsorted._fruit.erase(unsorted._fruit.begin());
+            unsorted.popFruit();
         }
         i++;
     }
