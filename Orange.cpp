@@ -8,8 +8,10 @@
 #include "Orange.hpp"
 #include "AFruit.hpp"
 
-Orange::Orange() : AFruit("orange", 7), ACitrus("orange", 7)
+Orange::Orange() : ACitrus()
 {
+    vitamins = 7;
+    name = "orange";
 }
 
 Orange::~Orange()

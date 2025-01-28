@@ -7,8 +7,10 @@
 
 #include "Almond.hpp"
 
-Almond::Almond() : ANut("almond", 2)
+Almond::Almond() : ANut()
 {
+    name = "Almond";
+    vitamins = 2;
 }
 
 Almond::~Almond()

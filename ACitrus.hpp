@@ -12,9 +12,9 @@
 #include <iostream>
 
 
-class ACitrus : public virtual AFruit {
+class ACitrus : public AFruit {
     public:
-        ACitrus(const std::string&, unsigned int);
+        ACitrus();
         ~ACitrus();
 };
 

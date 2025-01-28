@@ -7,9 +7,10 @@
 
 #include "Lemon.hpp"
 
-Lemon::Lemon() : AFruit("lemon", 4), ACitrus("lemon", 4)
+Lemon::Lemon() :  ACitrus()
 {
-
+    name = "lemon";
+    vitamins = 4;
 }
 
 Lemon::~Lemon()

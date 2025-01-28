@@ -7,8 +7,10 @@
 
 #include "Strawberry.hpp"
 
-Strawberry::Strawberry() : AFruit("strawberry", 6), ABerry("strawberry", 6)
+Strawberry::Strawberry() : ABerry()
 {
+    name = "strawberry";
+    vitamins = 6;
 }
 
 Strawberry::~Strawberry()

@@ -10,7 +10,7 @@
 
 #include "ACitrus.hpp"
 
-class Lemon : public virtual ACitrus {
+class Lemon : public  ACitrus {
 public:
     Lemon();
     ~Lemon();

@@ -12,7 +12,7 @@
 
 class ANut : public AFruit {
 public:
-    ANut(const std::string&, unsigned int);
+    ANut();
     ~ANut();
 };
 

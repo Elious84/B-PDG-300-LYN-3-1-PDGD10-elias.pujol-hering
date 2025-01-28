@@ -11,14 +11,14 @@
 #include <iostream>
 #include "IFruit.hpp"
 
-class AFruit : virtual public IFruit {
+class AFruit :  public IFruit {
 protected:
     std::string name;
     unsigned int vitamins;
     bool peeled;
 
 public:
-    AFruit(const std::string&, unsigned int);
+    AFruit();
     ~AFruit(){};
     unsigned int getVitamins() const override;
     std::string getName() const override;

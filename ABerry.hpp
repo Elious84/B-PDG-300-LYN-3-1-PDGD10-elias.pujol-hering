@@ -12,9 +12,9 @@
 #include <iostream>
 
 
-class ABerry : public  virtual AFruit {
+class ABerry : public AFruit {
 public:
-    ABerry(const std::string&, unsigned int);
+    ABerry();
     ~ABerry();
     void peel() override;
 };

@@ -46,12 +46,14 @@ bool FruitBox::pushFruit(IFruit *fruit)
 
 IFruit *FruitBox::popFruit()
 {
+    IFruit *temp;
     if (_fruit.size() == 0) {
         return nullptr;
     } else {
+        temp = *_fruit.begin();
         _fruit.erase(_fruit.begin());
     }
-    return 0;
+    return temp;
 }
 
 std::ostream &operator<<(std::ostream &os, const FruitBox &fruit)

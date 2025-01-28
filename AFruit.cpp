@@ -8,7 +8,7 @@
 #include "AFruit.hpp"
 #include <iostream>
 
-AFruit::AFruit(const std::string& name, unsigned int vitamins) : name(name), vitamins(vitamins), peeled(false)
+AFruit::AFruit()
 {
 }
 

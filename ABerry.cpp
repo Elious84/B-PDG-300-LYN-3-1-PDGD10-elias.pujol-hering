@@ -7,7 +7,7 @@
 
 #include "ABerry.hpp"
 
-ABerry::ABerry(const std::string& name, unsigned int vitamins): AFruit(name, vitamins) {
+ABerry::ABerry(): AFruit() {
     peeled = true;
 }
 
