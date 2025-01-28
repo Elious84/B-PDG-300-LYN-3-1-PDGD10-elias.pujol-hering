@@ -1,0 +1,65 @@
+/*
+** EPITECH PROJECT, 2025
+** B-PDG-300-LYN-3-1-PDGD10-elias.pujol-hering
+** File description:
+** FruitBox
+*/
+
+#include "FruitBox.hpp"
+#include "IFruit.hpp"
+#include <cassert>
+#include <iostream>
+#include <vector>
+
+FruitBox::FruitBox(unsigned int size) : _sizefruit(size), _fruit()
+{
+}
+
+FruitBox::~FruitBox()
+{
+}
+
+unsigned int FruitBox::getSize()
+{
+    return _sizefruit;
+}
+
+unsigned int FruitBox::nbFruits()
+{
+    return _fruit.size();
+}
+
+bool FruitBox::pushFruit(IFruit *fruit)
+{
+    if (_sizefruit == _fruit.size()) {
+        return false;
+    } else {
+        for (int i = 0; i < _fruit.size(); i++) {
+            if (_fruit[i] == fruit) {
+                return false;
+            }
+        }
+        _fruit.push_back(fruit);
+        return true;
+    }
+}
+
+IFruit *FruitBox::popFruit()
+{
+    if (_fruit.size() == 0) {
+        return nullptr;
+    } else {
+        _fruit.erase(_fruit.begin());
+    }
+    return 0;
+}
+
+std::ostream &operator<<(std::ostream &os, const FruitBox &fruit)
+{
+    for (int i = 0; i < fruit._fruit.size(); i++) {
+        os << "[name: \"" << fruit._fruit[i]->getName()
+           << "\", vitamins: " << fruit._fruit[i]->getVitamins()
+           << ", peeled: " << (fruit._fruit[i]->isPeeled() ? "true" : "false") << "]";
+    }
+    return os;
+}
