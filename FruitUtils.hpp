@@ -15,6 +15,8 @@ class FruitUtils {
         FruitUtils();
         ~FruitUtils();
         void sort (FruitBox & , FruitBox & , FruitBox & , FruitBox &) ;
+        FruitBox **pack(IFruit **, unsigned int);
+        IFruit **unpack(FruitBox **fruitBoxes);
 
     protected:
     private:

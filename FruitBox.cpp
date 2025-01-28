@@ -8,6 +8,7 @@
 #include "FruitBox.hpp"
 #include "IFruit.hpp"
 #include <cassert>
+#include <cstddef>
 #include <iostream>
 #include <vector>
 
@@ -34,7 +35,7 @@ bool FruitBox::pushFruit(IFruit *fruit)
     if (_sizefruit == _fruit.size()) {
         return false;
     } else {
-        for (int i = 0; i < _fruit.size(); i++) {
+        for (size_t i = 0; i < _fruit.size(); i++) {
             if (_fruit[i] == fruit) {
                 return false;
             }
@@ -56,9 +57,10 @@ IFruit *FruitBox::popFruit()
     return temp;
 }
 
+
 std::ostream &operator<<(std::ostream &os, const FruitBox &fruit)
 {   os << "[";
-    for (int i = 0; i < fruit._fruit.size(); i++) {
+    for (size_t i = 0; i < fruit._fruit.size(); i++) {
         os << "[name: \"" << fruit._fruit[i]->getName()
            << "\", vitamins: " << fruit._fruit[i]->getVitamins()
            << ", peeled: " << (fruit._fruit[i]->isPeeled() ? "true" : "false") << "]";

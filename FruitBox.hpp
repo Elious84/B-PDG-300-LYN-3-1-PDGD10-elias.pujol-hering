@@ -8,19 +8,22 @@
 
 #include "IFruit.hpp"
 #include <list>
+#include <ostream>
+#include <string>
 #include <vector>
 
 class FruitBox{
-    public:
-        FruitBox(unsigned int size);
-        ~FruitBox();
-        unsigned int getSize();
-        unsigned int nbFruits();
-        bool pushFruit(IFruit *);
-        IFruit* popFruit();
-        std::vector<IFruit *> _fruit;
     private:
         unsigned int _sizefruit;
+    public:
+        std::vector<IFruit *> _fruit;
+        FruitBox(unsigned int size);
+        ~FruitBox();
+        unsigned int nbFruits();
+        unsigned int getSize();
+        bool pushFruit(IFruit *);
+        IFruit* popFruit();
+        std::string print();
 
 };
 
