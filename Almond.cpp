@@ -9,7 +9,7 @@
 
 Almond::Almond() : ANut()
 {
-    name = "Almond";
+    name = "almond";
     vitamins = 2;
 }
 
