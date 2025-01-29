@@ -5,8 +5,7 @@
 ** Almond
 */
 
-#ifndef ALMOND_HPP_
-#define ALMOND_HPP_
+#pragma once
 #include "ANut.hpp"
 
 class Almond : public ANut {
@@ -14,5 +13,3 @@ public:
     Almond();
     ~Almond();
 };
-
-#endif /* !ALMOND_HPP_ */

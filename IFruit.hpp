@@ -5,8 +5,7 @@
 ** IFruit
 */
 
-#ifndef IFRUIT_HPP_
-#define IFRUIT_HPP_
+#pragma once
 
 #include <iostream>
 #include <string>
@@ -22,4 +21,3 @@ public:
 
 std::ostream& operator<<(std::ostream&, const IFruit&);
 
-#endif /* !IFRUIT_HPP_ */

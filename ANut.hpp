@@ -5,9 +5,7 @@
 ** IFruit
 */
 
-#ifndef ANUT_HPP_
-#define ANUT_HPP_
-
+#pragma once
 #include "AFruit.hpp"
 
 class ANut : public AFruit {
@@ -16,4 +14,4 @@ public:
     ~ANut();
 };
 
-#endif /* !IFRUIT_HPP_ */
+

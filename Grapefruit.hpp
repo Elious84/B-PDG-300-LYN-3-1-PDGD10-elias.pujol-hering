@@ -5,8 +5,9 @@
 ** IFruit
 */
 
-#ifndef Grapefruit_HPP_
-#define Grapefruit_HPP_
+
+
+#pragma once
 
 #include "ACitrus.hpp"
 #include "AFruit.hpp"
@@ -18,4 +19,4 @@ public:
 };
 
 
-#endif /* !IFRUIT_HPP_ */
+

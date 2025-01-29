@@ -18,6 +18,7 @@ FruitUtils::FruitUtils()
 
 FruitUtils::~FruitUtils()
 {
+
 }
 
 void FruitUtils::sort(FruitBox &unsorted, FruitBox &lemon, FruitBox &citrus,

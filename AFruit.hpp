@@ -5,17 +5,16 @@
 ** IFruit
 */
 
-#ifndef AFRUIT_HPP_
-#define AFRUIT_HPP_
+#pragma once
 
 #include <iostream>
 #include "IFruit.hpp"
 
 class AFruit :  public IFruit {
 protected:
-    std::string name;
-    unsigned int vitamins;
     bool peeled;
+    unsigned int vitamins;
+    std::string name;
 
 public:
     AFruit();
@@ -27,4 +26,4 @@ public:
     IFruit* clone() const override;
 };
 
-#endif /* !IFRUIT_HPP_ */
+

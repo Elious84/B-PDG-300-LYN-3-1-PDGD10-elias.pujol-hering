@@ -5,8 +5,7 @@
 ** Coconut
 */
 
-#ifndef COCONUT_HPP_
-#define COCONUT_HPP_
+#pragma once
 #include "ANut.hpp"
 
 class Coconut : public ANut {
@@ -16,4 +15,3 @@ class Coconut : public ANut {
 
 };
 
-#endif /* !COCONUT_HPP_ */

@@ -5,8 +5,7 @@
 ** FruitFactory
 */
 
-#ifndef FRUITFACTORY_HPP_
-#define FRUITFACTORY_HPP_
+#pragma once
 
 #include "IFruit.hpp"
 #include <vector>
@@ -22,4 +21,3 @@ private:
     std::vector<IFruit *> _register;
 };
 
-#endif /* !FRUITFACTORY_HPP_ */

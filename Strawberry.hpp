@@ -5,8 +5,7 @@
 ** Strawberry
 */
 
-#ifndef STRAWBERRY_HPP_
-#define STRAWBERRY_HPP_
+#pragma once
 #include "ABerry.hpp"
 
 class Strawberry : public ABerry {
@@ -15,4 +14,3 @@ public:
     ~Strawberry();
 };
 
-#endif /* !STRAWBERRY_HPP_ */

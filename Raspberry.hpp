@@ -5,9 +5,7 @@
 ** Raspberry
 */
 
-#ifndef RASPBERRY_HPP_
-#define RASPBERRY_HPP_
-
+#pragma once
 #include "ABerry.hpp"
 class Raspberry : public ABerry {
     public:
@@ -18,4 +16,3 @@ class Raspberry : public ABerry {
     private:
 };
 
-#endif /* !RASPBERRY_HPP_ */

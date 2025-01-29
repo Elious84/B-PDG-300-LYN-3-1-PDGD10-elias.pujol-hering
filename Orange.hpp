@@ -5,8 +5,7 @@
 ** IFruit
 */
 
-#ifndef ORANGE_HPP_
-#define ORANGE_HPP_
+#pragma once
 
 #include "ACitrus.hpp"
 
@@ -16,5 +15,3 @@ public:
     ~Orange();
 };
 
-
-#endif /* !IFRUIT_HPP_ */

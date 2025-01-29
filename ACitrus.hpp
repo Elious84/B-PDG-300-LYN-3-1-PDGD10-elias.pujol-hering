@@ -5,8 +5,7 @@
 ** IFruit
 */
 
-#ifndef ACITRUS_HPP_
-#define ACITRUS_HPP_
+#pragma once
 
 #include "AFruit.hpp"
 #include <iostream>
@@ -18,4 +17,3 @@ class ACitrus : public AFruit {
         ~ACitrus();
 };
 
-#endif /* !IFRUIT_HPP_ */

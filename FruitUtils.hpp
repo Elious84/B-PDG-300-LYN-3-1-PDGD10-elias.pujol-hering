@@ -5,8 +5,7 @@
 ** FruitUtils
 */
 
-#ifndef FRUITUTILS_HPP_
-#define FRUITUTILS_HPP_
+#pragma once
 
 #include "FruitBox.hpp"
 
@@ -14,12 +13,11 @@ class FruitUtils {
     public:
         FruitUtils();
         ~FruitUtils();
-        void sort (FruitBox & , FruitBox & , FruitBox & , FruitBox &) ;
-        FruitBox **pack(IFruit **, unsigned int);
-        IFruit **unpack(FruitBox **fruitBoxes);
+        static void sort (FruitBox & , FruitBox & , FruitBox & , FruitBox &) ;
+        static FruitBox **pack(IFruit **, unsigned int);
+        static IFruit **unpack(FruitBox **fruitBoxes);
 
     protected:
     private:
 };
 
-#endif /* !FRUITUTILS_HPP_ */

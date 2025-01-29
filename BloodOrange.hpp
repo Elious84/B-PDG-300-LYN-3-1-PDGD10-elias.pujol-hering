@@ -5,8 +5,7 @@
 ** IFruit
 */
 
-#ifndef BloodOrange_HPP_
-#define BloodOrange_HPP_
+#pragma once
 #include "Orange.hpp"
 
 class BloodOrange : public Orange {
@@ -16,4 +15,3 @@ public:
 };
 
 
-#endif /* !IFRUIT_HPP_ */

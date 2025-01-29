@@ -5,8 +5,7 @@
 ** IFruit
 */
 
-#ifndef ABERRY_HPP_
-#define ABERRY_HPP_
+#pragma once
 
 #include "AFruit.hpp"
 #include <iostream>
@@ -20,4 +19,3 @@ public:
 };
 
 
-#endif /* !IFRUIT_HPP_ */

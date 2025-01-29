@@ -5,6 +5,7 @@
 ** FruitBox
 */
 
+#pragma once
 
 #include "IFruit.hpp"
 #include <list>
