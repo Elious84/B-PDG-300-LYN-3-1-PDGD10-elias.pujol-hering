@@ -6,6 +6,7 @@
 */
 
 #include "AFruit.hpp"
+#include "IFruit.hpp"
 #include <iostream>
 
 AFruit::AFruit()
@@ -26,4 +27,12 @@ bool AFruit::isPeeled() const {
 
 void AFruit::peel() {
     peeled = true;
+}
+
+IFruit* AFruit::clone() const {
+    AFruit *Temp = new AFruit;
+    Temp->name = getName();
+    Temp->vitamins = getVitamins();
+    Temp->peeled = isPeeled();
+    return Temp;
 }

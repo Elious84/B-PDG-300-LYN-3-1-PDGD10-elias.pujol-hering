@@ -19,8 +19,8 @@ class FruitBox{
         std::vector<IFruit *> _fruit;
         FruitBox(unsigned int size);
         ~FruitBox();
-        unsigned int nbFruits();
-        unsigned int getSize();
+        unsigned int nbFruits() const;
+        unsigned int getSize() const;
         bool pushFruit(IFruit *);
         IFruit* popFruit();
         std::string print();

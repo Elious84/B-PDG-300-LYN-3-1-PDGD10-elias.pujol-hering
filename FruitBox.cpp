@@ -20,12 +20,12 @@ FruitBox::~FruitBox()
 {
 }
 
-unsigned int FruitBox::getSize()
+unsigned int FruitBox::getSize() const
 {
     return _sizefruit;
 }
 
-unsigned int FruitBox::nbFruits()
+unsigned int FruitBox::nbFruits() const
 {
     return _fruit.size();
 }

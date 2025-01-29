@@ -24,6 +24,7 @@ public:
     std::string getName() const override;
     bool isPeeled() const override;
     void peel() override;
+    IFruit* clone() const override;
 };
 
 #endif /* !IFRUIT_HPP_ */
