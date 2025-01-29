@@ -18,6 +18,10 @@ FruitBox::FruitBox(unsigned int size) : _sizefruit(size), _fruit()
 
 FruitBox::~FruitBox()
 {
+    for (size_t i = 0; i <  _fruit.size(); i++) {
+        if (_fruit[i] != nullptr)
+            delete _fruit[i];
+    }
 }
 
 unsigned int FruitBox::getSize() const
